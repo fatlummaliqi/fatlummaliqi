@@ -1,22 +1,9 @@
-# Fatlum Maliqi — personal site
+### Fatlum Maliqi
 
-A single static HTML page. No build step, no dependencies.
+I am a software engineer based in Kosovo.
 
-## Edit
+I am currently a Software Developer at wisoTech GmbH.
 
-Everything lives in `index.html`. Open it in a browser to preview, or run:
+Before that I spent nearly four years at Gjirafa, where I grew from backend intern to Technical Team Lead. I led the development of the GjirafaMall Sellers platform from the ground up, growing the team to seven engineers. I owned its architecture and technical direction from the first design through to production, set the team's code review and engineering standards, and mentored the developers on it.
 
-```bash
-python3 -m http.server 8000
-```
-
-## Deploy (Cloudflare Pages)
-
-1. Push this repo to GitHub.
-2. In Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**, pick this repo.
-3. Build settings:
-   - Framework preset: **None**
-   - Build command: *(leave empty)*
-   - Build output directory: `/`
-4. Deploy. Every push to `main` redeploys automatically; other branches get preview URLs.
-5. Optional: **Custom domains** tab → add your domain.
+I started out building backend services and REST APIs with .NET and SQL Server. I still care most about the same things: performance, scalability, and clean, maintainable code.
