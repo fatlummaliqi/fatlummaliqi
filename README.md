@@ -2,7 +2,7 @@
 
 I am a software engineer based in Kosovo.
 
-I am currently a Software Developer at wisoTech GmbH.
+I am currently working as a Software Developer at wisoTech GmbH.
 
 Before that I spent nearly four years at Gjirafa, where I grew from backend intern to Technical Team Lead. I led the development of the GjirafaMall Sellers platform from the ground up, growing the team to seven engineers. I owned its architecture and technical direction from the first design through to production, set the team's code review and engineering standards, and mentored the developers on it.
 
